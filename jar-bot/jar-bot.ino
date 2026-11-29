@@ -85,7 +85,7 @@ Preferences preferences;
 //------------------------------------------------------------------------------------------------
 void setup() {
   // Enable serial communications for debugging output
-  Serial.begin(9600);
+  Serial.begin(115200);
   delay(1000);
   Serial.println("");
 
@@ -541,6 +541,7 @@ void ProcessTouch(int Xpos,int Ypos) { // Handle touch-screen presses
       ScreenUpdate();
       PopoverMessage("Advancing Jar Position");
       if (Serial) Serial.println("Mode 3 Jar Advance +");
+      JarDistance = RotorSize / 8;
       SwitchJars(1);
     }
   } else if (CurrentMode == 3) {
