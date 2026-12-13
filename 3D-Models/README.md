@@ -10,4 +10,6 @@ Since the linear actuator that raises and lowers the detector arm is nothing hig
 
 The model **CB-Turntable-Segment.stl** must be printed four times and needs to be attached to the top of a 12" to 13" Lazy Susan to form a full circle. These provide placement markers for your jars and the gear drive that the model **CB-Flange-Gripper.stl** meshes with. You will want to apply some sort of [non-skid surface](https://www.amazon.com/dp/B0DZXWTQV2) or silicone coasters to the placement markers to keep your jars in place and immune to vibrations. Make absolutely sure that these four segments are perfectly centered and there are no gaps between them.
 
+The model **CB-Jar-Coaster.stl** should be printed in TPU at 0.2mm layers with no infill. It's recommended to set your slicer to print 6 layers per top and bottom sides and 3 perimeters. You will need 8 of these and then silicone them to the top of each jar riser in the turntable segments. These will prevent vibrations from causing your jars to move.
+
 If you are running a larger still and need to fill quart jars, you will want to use the **CB-Riser-Inside-Quart.stl** model instead of the pint size version that I used. The vertical travel distance is still the same, you're just using a taller inside riser with the linear actuator.
