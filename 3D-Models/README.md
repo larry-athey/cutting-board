@@ -8,7 +8,7 @@ The model **CB-Flange-Gripper.stl** should be printed with TPU or other rubber-l
 
 Since the linear actuator that raises and lowers the detector arm is nothing high tech, it may be noisy at times unless you add some kind of buffer to it. This problem can be quickly solved by applying some kind of heavy-ish grease to both parts of the riser, such as Lubriplate or Super Lube gel.
 
-The model **CB-Turntable-Segment.stl** must be printed four times and needs to be attached to the top of a 12" to 13" Lazy Susan to form a full circle. These provide placement markers for your jars and the gear drive that the model **CB-Flange-Gripper.stl** meshes with.
+The model **CB-Turntable-Segment.stl** must be printed four times and needs to be attached to the top of a 12" to 13" Lazy Susan to form a full circle. These provide placement markers for your jars and the gear drive that the model **CB-Flange-Gripper.stl** meshes with. It's recommended that you print this in PETG since ethanol spills will rot and weaken PLA.
 
 The model **CB-Jar-Coaster.stl** should be printed in TPU at 0.2mm layers with no infill. It's recommended to set your slicer to print 6 layers per top and bottom sides and 3 perimeters. You will need 8 of these and then silicone them to the top of each jar riser in the turntable segments. These will prevent vibrations from causing your jars to move.
 
