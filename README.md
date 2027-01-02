@@ -7,8 +7,6 @@ Subscribe to the official YouTube channel at https://www.youtube.com/@PanhandleP
 **Facebook Idiot:** _Why would you bother?_<br>
 **Me:** It's only a "bother" for somebody who couldn't do it on their best day. I'd rather have nicer things.
 
-**This project began on February 19, 2024 and is scheduled for a first official release in January, 2027.**
-
 _...No, I don't use AI to design and build my projects, I actually still know how to use my brain..._
 
 ---
